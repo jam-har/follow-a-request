@@ -36,3 +36,11 @@
 	port 8080
 	path /studios/3/game
 	query string 
+4. a. GET /books no body 200 (yes)
+   b. GET /books/5 no body 200 (yes)
+   c. POST /books body 200 (no- Every time you successfully complete this request, a new book is added.)
+   d. PUT /books/5 body 200 (yes)
+   e. DELETE /books/5 no body 200 (yes)
+   f. GET /books/6 no body 404 (yes)
+   g. POST /books body 400 (yes- You can send a bad request multiple times, but properly doing this method will result in change)
+   h. POST /books/4 body 405 (yes)
