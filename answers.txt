@@ -1,0 +1,38 @@
+1. Google.com 64.233.177.139
+   GitHub.com 140.82.112.3
+   Wikipedia.org 208.80.154.224
+2. Step 1, the name: I type in Wikipedia.org
+   Step 2, the DNS lookup: the DNS looks up Wikipedia and finds its IP address
+   Step 3, the IP address: the IP address is found.
+   Step 4, the port: port 443 is used for HTTPS
+   Step 5, the program: Wikipedia's webpage is shown
+3. http://localhost:8080/games/7
+	protocol http
+	host localhost
+	port 8080
+	path /games/7
+	query string 
+   https://store.example.com/games
+	protocol https
+	host example.com
+	port 443
+	path /game
+	query string 
+   http://localhost:3000/games?genre=Action
+	protocol http
+	host localhost
+	port 3000
+	path /games
+	query string genre=Action 
+   https://api.example.com:8443/games?maxPrice=20&multiplayer=true
+	protocol https
+	host example.com
+	port 8443
+	path /games
+	query string maxPrice=20&multiplayer=true 
+   http://10.0.0.15:8080/studios/3/game
+	protocol http
+	host 10.0.0.15
+	port 8080
+	path /studios/3/game
+	query string 
